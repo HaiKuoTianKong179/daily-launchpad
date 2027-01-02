@@ -40,10 +40,16 @@ small{font-size:14px;color:#586a60;margin-top:3px}
   img{width:34px;height:34px}
   strong{font-size:15px;margin-top:4px}
 }
-.card.installer{grid-column:1/-1;flex-direction:row;gap:12px;padding:12px 32px}
-.installer svg{width:40px;height:40px;flex:none}
-.installer span{text-align:left}
-.installer strong,.installer small{display:block;margin:0}
+.card svg{width:40px;height:40px;flex:none}
+.card.compact{padding:12px 4px}
+.compact strong{margin-top:6px;font-size:clamp(13px,3.75vw,16px)}
+@media(min-width:701px),(max-height:480px) and (min-width:510px){
+  nav{grid-template-columns:repeat(6,minmax(0,1fr))}
+  .card{grid-column:span 2}
+  .card.compact{grid-column:span 3;display:grid;grid-template-columns:40px auto;column-gap:12px;text-align:left}
+  .compact svg{grid-row:span 2}
+  .compact strong,.compact small{margin:0}
+}
 </style>
 </head>
 <body>
@@ -71,9 +77,13 @@ small{font-size:14px;color:#586a60;margin-top:3px}
     <a class="card" href="https://www.apkmirror.com/uploads/?appcategory=android-accessibility-suite" target="_blank" rel="noopener noreferrer">
       <img src="./icons/access.png" alt=""><strong>Accessibility</strong><small>安卓无障碍套件</small>
     </a>
-    <a class="card installer" href="https://www.apkmirror.com/uploads/?appcategory=apkmirror-installer-official" target="_blank" rel="noopener noreferrer">
+    <a class="card compact" href="https://www.apkmirror.com/uploads/?appcategory=apkmirror-installer-official" target="_blank" rel="noopener noreferrer">
       <svg aria-hidden="true" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#ed7624"/><path d="M20 8v16m-7-7 7 7 7-7M9 25v5h22v-5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span><strong>APKMirror Installer</strong><small>APKM 安装器</small></span>
+      <strong>APKMirror Installer</strong><small>APKM 安装器</small>
+    </a>
+    <a class="card compact" href="https://m.app.mi.com/details?id=com.duokan.phone.remotecontroller" target="_blank" rel="noopener noreferrer">
+      <svg aria-hidden="true" viewBox="0 0 40 40" fill="none"><rect width="40" height="40" rx="10" fill="#1677dc"/><g stroke="white" stroke-width="2" stroke-linecap="round"><rect x="13" y="12" width="14" height="22" rx="5"/><path d="M14 7q6-4 12 0M17 9q3-2 6 0M18 28h4"/><circle cx="20" cy="20" r="3.5"/></g></svg>
+      <strong>小米万能遥控</strong><small>小米应用商店</small>
     </a>
   </nav>
 </main>
