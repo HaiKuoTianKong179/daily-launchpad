@@ -28,10 +28,15 @@ footer{margin-top:20px;font-size:10px}
 .card{min-height:96px;justify-content:space-between}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.device-link{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:40px;padding:0 12px;border-radius:22px;color:var(--ink);background:var(--accent);text-decoration:none;font-size:14px;font-weight:600;margin-left:auto}
+.device-link:hover{background:#cddfa1}
+.device-link:focus-visible{outline:3px solid #7b9656;outline-offset:3px}
+.top{gap:14px;flex-wrap:wrap}
+@media(max-width:700px){.device-link{width:40px;padding:0}.device-link span{display:none}.top{gap:8px;margin-bottom:8px}}
 </style>
 </head>
 <body><main>
-<header class="top"><div class="wordmark"><span class="mark" aria-hidden="true">↗</span>日常<span style="color:#a3ac98;font-weight:400">/</span>导航</div><time class="date" id="date"></time></header>
+<header class="top"><div class="wordmark"><span class="mark" aria-hidden="true">↗</span>日常<span style="color:#a3ac98;font-weight:400">/</span>导航</div><a class="device-link" href="./redmi-note3.html" title="Redmi Note 3 软件下载" aria-label="Redmi Note 3 软件下载"><svg aria-hidden="true" width="18" height="20" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="1.5" width="12" height="19" rx="3"/><path d="M9 17.5h2" stroke-linecap="round"/></svg><span>Redmi Note 3</span></a><time class="date" id="date"></time></header>
 <section class="intro"><div class="eyebrow"><span class="dot"></span>YOUR DAILY CORNER</div><h1>常去的地方，<br>一触即达。</h1><p>天气、资讯与消息。把日常，放在顺手的地方。</p><div class="orbit" aria-hidden="true"></div></section>
 <section aria-label="常用网站"><div class="toolbar"><div class="tabs" aria-label="按类别筛选"><button class="tab" data-filter="all" aria-pressed="true">全部 <small>6</small></button><button class="tab" data-filter="read" aria-pressed="false">日常阅读</button><button class="tab" data-filter="message" aria-pressed="false">消息通讯</button></div><label class="search"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 5 5"/></svg><input type="search" id="search" aria-label="查找网站" placeholder="查找网站…" autocomplete="off"></label></div>
 <div class="grid">
